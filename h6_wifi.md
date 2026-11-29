@@ -16,6 +16,8 @@ For ease of use, I had the lab open on my host Windows PC, as it seemed like the
 
 I noticed the keyboard seemed to be set on US, which I changed (temporarily) to Finnish with the command `setxkbmap fi`.
 
+### Challenge 00. What is the contents of the file /root/flag.txt on the VM?
+
 I started with the introduction challenge *00. What is the contents of the file /root/flag.txt on the VM?*
 
 Inside the VM, I used the command `cat /root/flag.txt` to print the contents of the file. I wasn't expecting it to work just like that, but I had to test it, and to my surprise it did.
@@ -25,6 +27,8 @@ Inside the VM, I used the command `cat /root/flag.txt` to print the contents of 
 I inserted the flag **flag{2162ae75cdefc5f731dfed4efa8b92743d1fb556}** into the lab challenge and got a success.
 
 <img width="411" height="167" alt="kuva" src="https://github.com/user-attachments/assets/091da5a9-fc37-4726-a7c3-b4536af86c50" />
+
+### Challenge 01. What is the channel that the wifi-global Access Point is currently using?
 
 The next challenge *01. What is the channel that the wifi-global Access Point is currently using?* was already a bit more challenging and I had to peek at the hints offered.
 
@@ -72,7 +76,7 @@ As a result we get different types of files where the scan is saved, in addition
 
 <img width="392" height="133" alt="kuva" src="https://github.com/user-attachments/assets/05af6d4d-34fc-4151-b811-2a407129c3c9" />
 
-
+### Challenge 02. What is the MAC of the wifi-IT client?
 
 ¨<img width="1177" height="33" alt="kuva" src="https://github.com/user-attachments/assets/7633454c-7b0f-4445-9770-89b47db18828" />
 
