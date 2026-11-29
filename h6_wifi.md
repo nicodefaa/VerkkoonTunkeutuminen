@@ -111,6 +111,27 @@ network={
 
 <img width="370" height="132" alt="kuva" src="https://github.com/user-attachments/assets/be24737b-19e2-4a9a-b5d7-ca6f03e8b8fa" />
 
+`sudo wpa_supplicant -Dnl80211 -iwlan2 -c open.conf`:
+
+<img width="841" height="176" alt="kuva" src="https://github.com/user-attachments/assets/f6020a90-2ead-4dfa-8d05-b1118bbae1af" />
+
+`sudo dhclient -v wlan2` in another terminal:
+
+<img width="607" height="320" alt="kuva" src="https://github.com/user-attachments/assets/c10b8e3b-21eb-4e34-9afe-843cdaa1e569" />
+
+On a web browser navigating to the address 192.168.10.1:
+
+<img width="393" height="471" alt="kuva" src="https://github.com/user-attachments/assets/d3eb17dd-0e24-41c8-aa1c-31f5c196fef6" />
+
+`sudo systemctl stop network-manager` gave an error, but the rest of the commands went through. `sudo ip link set wlan2 down` > `sudo macchanger -m b0:72:bf:44:b0:49 wlan2` > `sudo ip link set wlan2 up`:
+
+<img width="728" height="192" alt="kuva" src="https://github.com/user-attachments/assets/620bcdac-e6c6-4156-bfd5-95f9bd521d51" />
+
+`sudo wpa_supplicant -Dnl80211 -iwlan2 -c open.conf` > `sudo dhclient -v wlan2` > `wireshark ~/wifi/scanc6-01.cap`
+
+<img width="1197" height="55" alt="kuva" src="https://github.com/user-attachments/assets/a8300bf1-ea9d-4d39-8585-483039a21b37" />
+
+<img width="598" height="142" alt="kuva" src="https://github.com/user-attachments/assets/24586dc8-0cde-44bf-8bb2-3815bfcc65f7" />
 
 
 
