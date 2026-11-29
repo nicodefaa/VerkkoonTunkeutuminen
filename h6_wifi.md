@@ -78,7 +78,18 @@ As a result we get different types of files where the scan is saved, in addition
 
 ### Challenge 02. What is the MAC of the wifi-IT client?
 
-¨<img width="1177" height="33" alt="kuva" src="https://github.com/user-attachments/assets/7633454c-7b0f-4445-9770-89b47db18828" />
+For this one I used a walkthrough Youtube-video (González 2025) as a guide. The video was in Spanish, so I used Youtube's automatic translation subtitles to understand it.
+
+I used the same command as before `sudo airodump-ng wlan0mon -w ~/wifi/scan --manufacturer --wps --band abg`, where we can see the channel wifi-IT was using was **11**:
+
+<img width="1177" height="33" alt="kuva" src="https://github.com/user-attachments/assets/7633454c-7b0f-4445-9770-89b47db18828" />
+
+Next to filter the results to only channel 11 `sudo airodump-ng wlan0mon --channel 11`:
+
+<img width="1128" height="387" alt="kuva" src="https://github.com/user-attachments/assets/63c09476-4699-44c4-9f15-b6dc5087d2eb" />
+
+In the results we can see wifi-IT with the BSSID **F0:9F:C2:1A:CA:25**, and on the bottom a station associated with it **10:F9:6F:AC:53:52**.
+
 
 
 <br>
