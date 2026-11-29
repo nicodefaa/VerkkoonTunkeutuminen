@@ -127,13 +127,17 @@ On a web browser navigating to the address 192.168.10.1:
 
 <img width="728" height="192" alt="kuva" src="https://github.com/user-attachments/assets/620bcdac-e6c6-4156-bfd5-95f9bd521d51" />
 
-`sudo wpa_supplicant -Dnl80211 -iwlan2 -c open.conf` > `sudo dhclient -v wlan2` > `wireshark ~/wifi/scanc6-01.cap`
+`sudo wpa_supplicant -Dnl80211 -iwlan2 -c open.conf` > `sudo dhclient -v wlan2` > `wireshark ~/wifi/scanc6-01.cap`:
+
+In Wireshark we can see the username **free1** and password **Jyl1iq8UajZ1fEK**, as shown in the walkthrough.
 
 <img width="1197" height="55" alt="kuva" src="https://github.com/user-attachments/assets/a8300bf1-ea9d-4d39-8585-483039a21b37" />
 
 <img width="598" height="142" alt="kuva" src="https://github.com/user-attachments/assets/24586dc8-0cde-44bf-8bb2-3815bfcc65f7" />
 
+The lab didn't accept this as the correct answer, though:
 
+<img width="429" height="140" alt="kuva" src="https://github.com/user-attachments/assets/66276fbf-c7c7-410d-9690-2c39535ddf93" />
 
 <br>
 
