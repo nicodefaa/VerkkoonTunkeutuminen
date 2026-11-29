@@ -90,6 +90,10 @@ Next to filter the results to only channel 11 `sudo airodump-ng wlan0mon --chann
 
 In the results we can see wifi-IT with the BSSID **F0:9F:C2:1A:CA:25**, and on the bottom a station associated with it **10:F9:6F:AC:53:52**.
 
+<img width="420" height="176" alt="kuva" src="https://github.com/user-attachments/assets/46068e11-8c42-433a-826b-2322eecfee24" />
+
+10:F9:6F:AC:53:52 was the correct answer.
+
 
 
 <br>
