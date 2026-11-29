@@ -102,12 +102,12 @@ Next challenge I jumped to was 06 in the OPN-section. I followed the official wa
 
 `nano open.conf` to create a new file and add the configuration into it:
 
-`
+```
 network={
 	ssid="wifi-guest"
 	key_mgmt=NONE
 }
-`
+```
 
 <img width="370" height="132" alt="kuva" src="https://github.com/user-attachments/assets/be24737b-19e2-4a9a-b5d7-ca6f03e8b8fa" />
 
