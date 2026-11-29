@@ -143,13 +143,13 @@ The lab didn't accept this as the correct answer, though:
 
 ## b) Task: Write a report about what you learned and which things surprised you as you did the exercises (Karvinen & Iso-Anttila 2026)
 
-
+In all honesty I don't think I learned much else other than that airmon-ng and airodump-ng can be used to monitor network access points, to show and save data about traffic to be later inspected with programs like Wireshark. I feel like these exercises skipped a lot of basics and expected you to already have some experience on these programs. The fact that the traffic capture displayed form-inputs like username and password HTTP protocol (not HTTPS) did not surprise me, as I had already learned that in previous courses.
 
 <br>
 
 ## c) Task: How has your attitude changed regarding WLAN security after you did the exercises? (Karvinen & Iso-Anttila 2026)
 
-
+I've always been wary of public WiFis, so my attitude didn't change much, rather just solidified. I never connect to public WiFis except when necessarily, like using the network at school using my school-specific laptop. I know public WiFis can be listened to by others and sensitive information can leak if the traffic is not encrypted.
 
 <br>
 
