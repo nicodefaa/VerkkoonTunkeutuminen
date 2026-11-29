@@ -42,7 +42,35 @@ Following the walkthrough, I first created a new directory `mkdir ~/wifi` as sug
 
 <img width="1151" height="669" alt="kuva" src="https://github.com/user-attachments/assets/16a8bfee-df25-423b-9a28-71811e395336" />
 
-44 was the correct answer.
+**44** was the correct answer.
+
+The walkthrough did very little to explain what we actually did here, and I didn't find any other good guides about the lab on the internet, so I asked Copilot to give me a little more precise explanation of what is happening here:
+
+Normally Wi-Fi card operates in managed mode, where you only see traffic related to networks you connect to, ignoring most Wi-Fi frames in the air.
+
+`sudo airmon-ng start wlan0` puts the card in monitor mode, where the adapter listens to every 802.11 frame it can hear, without need for connection.
+
+*Analogy given by Copilot:*
+
+*Managed (Normal) mode = Listen to your own phone call.*
+
+*Monitor mode = Listen to every conversation in the room.*
+
+The command broken down:
+
+`airodump-ng wlan0mon` = start the scan & packet capture tool to inspect the monitor-mode interface (wlan0mon)
+
+`-w ~/wifi/scan` = option to write results into the given directory using the prefix (scan)
+
+`--manufacturer` = tells airondump to perform OUI lookup
+
+`--wps` = adds WPS (Wi-Fi Protected Setup) data
+
+`--band abg` = to scan both 2.4 GHz and 5 GHz channels (a = 5 GHz, b = 2.4 GHz, g = 2.4 Ghz)
+
+As a result we get different types of files where the scan is saved, in addition to displaying the info on screen when running the command:
+
+<img width="392" height="133" alt="kuva" src="https://github.com/user-attachments/assets/05af6d4d-34fc-4151-b811-2a407129c3c9" />
 
 
 <br>
