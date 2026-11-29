@@ -94,6 +94,24 @@ In the results we can see wifi-IT with the BSSID **F0:9F:C2:1A:CA:25**, and on t
 
 10:F9:6F:AC:53:52 was the correct answer.
 
+### Challenge 06. What is the flag on the AP router of the wifi-guest network? 
+
+Next challenge I jumped to was 06 in the OPN-section. I followed the official walkthrough for this one (r4ulcl 2023).
+
+`sudo airmon-ng start wlan0` to start monitor mode and `sudo airodump-ng wlan0mon -w ~/wifi/scanc6 --manufacturer --wps -c6` to display access points on channel 6.
+
+`nano open.conf` to create a new file and add the configuration into it:
+
+`
+network={
+	ssid="wifi-guest"
+	key_mgmt=NONE
+}
+`
+
+<img width="370" height="132" alt="kuva" src="https://github.com/user-attachments/assets/be24737b-19e2-4a9a-b5d7-ca6f03e8b8fa" />
+
+
 
 
 <br>
