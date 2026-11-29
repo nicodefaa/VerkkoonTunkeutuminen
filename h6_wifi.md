@@ -73,6 +73,10 @@ As a result we get different types of files where the scan is saved, in addition
 <img width="392" height="133" alt="kuva" src="https://github.com/user-attachments/assets/05af6d4d-34fc-4151-b811-2a407129c3c9" />
 
 
+
+¨<img width="1177" height="33" alt="kuva" src="https://github.com/user-attachments/assets/7633454c-7b0f-4445-9770-89b47db18828" />
+
+
 <br>
 
 ## b) Task: Write a report about what you learned and which things surprised you as you did the exercises (Karvinen & Iso-Anttila 2026)
@@ -88,6 +92,8 @@ As a result we get different types of files where the scan is saved, in addition
 <br>
 
 List of references:
+
+González, P. 2025. Walktrough/Guia de Wifi Challenge Lab 2.1v | Challenges 0 - 8. Youtube-video. Watchable: https://www.youtube.com/watch?v=bF-s1hpILPU. Watched: 29.11.2026.
 
 Haaga-Helia. n.d. WIFI. Readable: https://hhmoodle.haaga-helia.fi/pluginfile.php/5055846/mod_resource/content/1/01-WIFI.pdf. Read: 27.11.2026.
 
