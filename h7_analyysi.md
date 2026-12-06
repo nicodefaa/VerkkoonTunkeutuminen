@@ -91,6 +91,11 @@ Task: Find or create an example signal and analyze it using your chosen tool. Ca
 
 I chose the file **g001_433.96M_250k.complex16u** to analyze from Karl Lohner's github post that also included a walkthrough for the analysis (Lohner n.d.).
 
+`urh` to start URH and open the file from the menu. With autodetected parameters it looked like this:
+
+<img width="1342" height="499" alt="kuva" src="https://github.com/user-attachments/assets/583d4457-41da-4ce9-816c-eb57c78b5a4e" />
+
+
 <br>
 
 List of references:
