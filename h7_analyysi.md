@@ -1,4 +1,4 @@
-# h7 Analyysi / Analysis
+# h7 Analyysi / Analysis      - Nico Defaa
 
 <br>
 
@@ -12,6 +12,10 @@ As with all other weekly exercises, I started by running `sudo apt-get update &&
 
 Task: Create a summary / cheatsheet of the whole course's topic. Include information how you can analyze, manipulate and decrypt network traffic in practice. Technical tests on the machine not required here. (Karvinen & Iso-Anttila 2026)
 
+### Some important things to memorize
+
+**Wavelength** is calculated by Online calculator: [(Commsbrief)](https://commsbrief.com/wavelength-calculator-calculating-wavelength-of-radio-waves/)
+
 <br>
 
 ## a) "Analysoi signaali"
@@ -23,7 +27,6 @@ Task: Find or create an example signal and analyze it using your chosen tool. Ca
 ## b) Voluntary bonus
 
 <br>
-
 
 List of references:
 
