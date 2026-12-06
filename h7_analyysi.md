@@ -95,6 +95,8 @@ I chose the file **g001_433.96M_250k.complex16u** to analyze from Karl Lohner's 
 
 <img width="1342" height="499" alt="kuva" src="https://github.com/user-attachments/assets/583d4457-41da-4ce9-816c-eb57c78b5a4e" />
 
+It appeared to use ASK (Amplitude Shift Keying), and was recorded on Frequency 433.92M and 250k samples per second.
+
 Changing the Signal View to *Spectrogram* we can see the recording holds two separate signal bursts, with the second one being slighty higher frequency:
 
 <img width="1402" height="406" alt="kuva" src="https://github.com/user-attachments/assets/a469b663-d8c6-4a62-b57f-d3c6d943a5c5" />
@@ -103,9 +105,18 @@ This is also clear in *Demodulated* view:
 
 <img width="1086" height="252" alt="kuva" src="https://github.com/user-attachments/assets/85911873-083e-4b2e-8d1e-13faa6838976" />
 
+For some reason URH only showed raw bits for the second part of the signal:
+
+<img width="1148" height="423" alt="kuva" src="https://github.com/user-attachments/assets/66bf2f8f-d4cd-46a7-ace6-7cc9af138e9a" />
+
+In *Spectrogram* view I selected a frequency range and applied a bandpass filter:
+
+<img width="1120" height="393" alt="kuva" src="https://github.com/user-attachments/assets/84054df9-26f8-428e-b791-c6c3145165b1" />
+
+Resulting in another signal view of *g001_433.96M_250k filtered with f_low=0.03719 f_high=-0.05096 bw=0.08*:
 
 
-
+(Reference: Lohner n.d.)
 
 <br>
 
