@@ -26,6 +26,8 @@ Task: Create a summary / cheatsheet of the whole course's topic. Include informa
 
 <img width="350" height="740" alt="kuva" src="https://github.com/user-attachments/assets/3b7e6177-1fb5-4eed-be0d-bbca7733f982" />
 
+*From [h2](https://github.com/nicodefaa/VerkkoonTunkeutuminen/blob/main/h2_nuuh.md)*
+
 
 <br>
 
