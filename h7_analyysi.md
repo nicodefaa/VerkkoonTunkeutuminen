@@ -10,7 +10,7 @@ As with all other weekly exercises, I started by running `sudo apt-get update &&
 
 ## x) "Luntti"
 
-Task: Create a summary / cheatsheet of the whole course's topic. Include information how you can analyze, manipulate and decrypt network traffic in practice. (Karvinen & Iso-Anttila 2026)
+Task: Create a summary / cheatsheet of the whole course's topic. Include information how you can analyze, manipulate and decrypt network traffic in practice. Technical tests on the machine not required here. (Karvinen & Iso-Anttila 2026)
 
 <br>
 
