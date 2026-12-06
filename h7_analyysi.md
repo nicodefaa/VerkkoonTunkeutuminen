@@ -109,11 +109,25 @@ For some reason URH only showed raw bits for the second part of the signal:
 
 <img width="1148" height="423" alt="kuva" src="https://github.com/user-attachments/assets/66bf2f8f-d4cd-46a7-ace6-7cc9af138e9a" />
 
+According to Lohner (n.d.), since the file was captured in 250k samples per second, we needed to multiply the URH-displayed seconds by 4 to get the real values.
+
+<img width="79" height="33" alt="kuva" src="https://github.com/user-attachments/assets/7cabe7eb-23f3-4321-897f-346a2a327fc0" />
+
+URH displayed 65.54 ms for the full duration of the capture when everything was selected, which would mean that the length in real-time was **262,16 ms** (65,54 x 4).
+
 In *Spectrogram* view I selected a frequency range and applied a bandpass filter:
 
 <img width="1120" height="393" alt="kuva" src="https://github.com/user-attachments/assets/84054df9-26f8-428e-b791-c6c3145165b1" />
 
-Resulting in another signal view of *g001_433.96M_250k filtered with f_low=0.03719 f_high=-0.05096 bw=0.08*:
+Resulting in another signal view of *g001_433.96M_250k filtered with f_low=0.03719 f_high=-0.05096 bw=0.08* on FSK Modulation:
+
+<img width="1328" height="291" alt="kuva" src="https://github.com/user-attachments/assets/0a939587-3bcb-4351-8a41-0423ea37f76c" />
+
+I also used rtl-433 to try and analyze the pulse `rtl_433 -r g001_433.96M_250k.cf32 -A`:
+
+<img width="758" height="367" alt="kuva" src="https://github.com/user-attachments/assets/1e9aa3de-3543-48f8-8dfd-ce9ada3d182e" />
+
+
 
 
 (Reference: Lohner n.d.)
