@@ -8,15 +8,19 @@ As with all other weekly exercises, I started by running `sudo apt-get update &&
 
 <br>
 
-## x) Luntti.
+## x) "Luntti"
+
+Task: Create a summary / cheatsheet of the whole course's topic. Include information how you can analyze, manipulate and decrypt network traffic in practice. (Karvinen & Iso-Anttila 2026)
 
 <br>
 
-## a) Analysoi signaali.
+## a) "Analysoi signaali"
+
+Task: Find or create an example signal and analyze it using your chosen tool. Cannot be the same combination of signal + tool used in previous exercise. (Karvinen & Iso-Anttila 2026)
 
 <br>
 
-## b) Voluntary bonus.
+## b) Voluntary bonus
 
 <br>
 
