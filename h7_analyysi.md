@@ -12,7 +12,7 @@ As with all other weekly exercises, I started by running `sudo apt-get update &&
 
 Task: Create a summary / cheatsheet of the whole course's topic. Include information how you can analyze, manipulate and decrypt network traffic in practice. Technical tests on the machine not required here. (Karvinen & Iso-Anttila 2026)
 
-### Some important things to remember
+### Some important general things to remember
 
 **Wavelength** is calculated by *Velocity (speed of light) / frequency = wavelength in meters*. Online calculator: [Commsbrief](https://commsbrief.com/wavelength-calculator-calculating-wavelength-of-radio-waves/).
 
@@ -26,7 +26,21 @@ Task: Create a summary / cheatsheet of the whole course's topic. Include informa
 
 <img width="350" height="740" alt="kuva" src="https://github.com/user-attachments/assets/3b7e6177-1fb5-4eed-be0d-bbca7733f982" />
 
-*From [h2](https://github.com/nicodefaa/VerkkoonTunkeutuminen/blob/main/h2_nuuh.md)*
+*From [h2_nuuh](https://github.com/nicodefaa/VerkkoonTunkeutuminen/blob/main/h2_nuuh.md)*.
+
+### rtl_433
+
+Install: `sudo install install rtl_433`
+
+Version and devices check: `rtl_433` or `/usr/bin/rtl_433`
+
+Analyze a file: `rtl_433 filename` (eg. `rtl_433 test.cs8`)
+
+More in: [h3_aaltoja_harjaamassa (b, c, d)](https://github.com/nicodefaa/VerkkoonTunkeutuminen/blob/main/h3_aaltoja_harjaamassa.md)
+
+### URH (Universal Radio Hacker)
+
+
 
 
 <br>
