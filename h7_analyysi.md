@@ -22,6 +22,9 @@ Task: Create a summary / cheatsheet of the whole course's topic. Include informa
 
 **FM** = Frequency Modulation, frequency changes, higher sound quality
 
+**TCP/IP Layer-stack:**
+
+<img width="350" height="740" alt="kuva" src="https://github.com/user-attachments/assets/3b7e6177-1fb5-4eed-be0d-bbca7733f982" />
 
 
 <br>
