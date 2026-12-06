@@ -12,11 +12,17 @@ As with all other weekly exercises, I started by running `sudo apt-get update &&
 
 Task: Create a summary / cheatsheet of the whole course's topic. Include information how you can analyze, manipulate and decrypt network traffic in practice. Technical tests on the machine not required here. (Karvinen & Iso-Anttila 2026)
 
-### Some important things to memorize
+### Some important things to remember
 
-**Wavelength** is calculated by *Velocity (speed of light) / frequency = wavelength in meters*. Online calculator: [Commsbrief](https://commsbrief.com/wavelength-calculator-calculating-wavelength-of-radio-waves/)
+**Wavelength** is calculated by *Velocity (speed of light) / frequency = wavelength in meters*. Online calculator: [Commsbrief](https://commsbrief.com/wavelength-calculator-calculating-wavelength-of-radio-waves/).
 
-**Speed of light** is 299 792 458 m/s
+**Speed of light** is 299 792 458 m/s.
+
+**AM** = Amplitude Modulation, wavelength changes, longer distance
+
+**FM** = Frequency Modulation, frequency changes, higher sound quality
+
+
 
 <br>
 
