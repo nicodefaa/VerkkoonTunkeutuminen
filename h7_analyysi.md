@@ -68,6 +68,21 @@ Body: Lc Length (e.g. 07 for 7 following bytes) > Data (the following X bytes) >
 
 More: [h4_NFC_RFID (b)](https://github.com/nicodefaa/VerkkoonTunkeutuminen/blob/main/h4_NFC_RFID.md)
 
+### Aircrack-ng
+
+Monitor a network interface card: `airmon-ng start wlan0`
+
+Start a scan: `airodump-ng wlan0mon`
+
+Add to scan:
+
+- Save results in files: `-w ~/wifi/scan`
+- OUI Lookup: `--manufacturer`
+- WPS data: `--wps`
+- Scan both 2.4GHz and 5GHz: `--band abg`
+
+More: [h6_wifi (a)](https://github.com/nicodefaa/VerkkoonTunkeutuminen/blob/main/h6_wifi.md)
+
 <br>
 
 ## a) "Analysoi signaali"
