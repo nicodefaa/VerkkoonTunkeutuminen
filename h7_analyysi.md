@@ -87,7 +87,7 @@ More: [h6_wifi (a)](https://github.com/nicodefaa/VerkkoonTunkeutuminen/blob/main
 
 ## a) "Analysoi signaali"
 
-Task: Find or create an example signal and analyze it using your chosen tool. Cannot be the same combination of signal + tool used in previous exercise. (Karvinen & Iso-Anttila 2026)
+Task: Find or create an example signal and analyze it using your chosen tool. Cannot be the same combination of signal+tool used in previous exercises. (Karvinen & Iso-Anttila 2026)
 
 I chose the file **g001_433.96M_250k.complex16u** to analyze from Karl Lohner's github post that also included a walkthrough for the analysis (Lohner n.d.).
 
@@ -95,6 +95,19 @@ I chose the file **g001_433.96M_250k.complex16u** to analyze from Karl Lohner's 
 
 <img width="1342" height="499" alt="kuva" src="https://github.com/user-attachments/assets/583d4457-41da-4ce9-816c-eb57c78b5a4e" />
 
+Changing the Signal View to *Spectrogram* we can see the recording holds two separate signal bursts, with the second one being slighty higher frequency:
+
+<img width="1402" height="406" alt="kuva" src="https://github.com/user-attachments/assets/a469b663-d8c6-4a62-b57f-d3c6d943a5c5" />
+
+This is also clear in *Demodulated* view:
+
+<img width="1086" height="252" alt="kuva" src="https://github.com/user-attachments/assets/85911873-083e-4b2e-8d1e-13faa6838976" />
+
+
+
+
+
+<br>
 
 <br>
 
