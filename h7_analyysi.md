@@ -26,7 +26,7 @@ Task: Create a summary / cheatsheet of the whole course's topic. Include informa
 
 <img width="350" height="740" alt="kuva" src="https://github.com/user-attachments/assets/3b7e6177-1fb5-4eed-be0d-bbca7733f982" />
 
-*From [h2_nuuh](https://github.com/nicodefaa/VerkkoonTunkeutuminen/blob/main/h2_nuuh.md)*.
+*Image from [h2_nuuh](https://github.com/nicodefaa/VerkkoonTunkeutuminen/blob/main/h2_nuuh.md)*.
 
 ### rtl_433
 
@@ -40,7 +40,11 @@ More in: [h3_aaltoja_harjaamassa (b, c, d)](https://github.com/nicodefaa/Verkkoo
 
 ### URH (Universal Radio Hacker)
 
+Install: `sudo apt-get install pipx` > `pipx install urh`
 
+Fix if graph not showing: `pipx runpip urh install "PyQt6<6.12"`
+
+To run: `urh`
 
 
 <br>
