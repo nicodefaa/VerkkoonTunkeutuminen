@@ -89,12 +89,12 @@ More: [h6_wifi (a)](https://github.com/nicodefaa/VerkkoonTunkeutuminen/blob/main
 
 Task: Find or create an example signal and analyze it using your chosen tool. Cannot be the same combination of signal + tool used in previous exercise. (Karvinen & Iso-Anttila 2026)
 
-<br>
-
-## b) Voluntary bonus
+I chose the file **g001_433.96M_250k.complex16u** to analyze from Karl Lohner's github post that also included a walkthrough for the analysis (Lohner n.d.).
 
 <br>
 
 List of references:
 
 Karvinen, T. & Iso-Anttila, L. 2026. Verkkoon tunkeutuminen ja tiedustelu - Network Attacks and Reconnaissance. Readable: https://terokarvinen.com/verkkoon-tunkeutuminen-ja-tiedustelu/. Read: 6.12.2026.
+
+Lohner, K. n.d. Manually Decoding ASK PWM Signals from rtl_433 Signal I/Q Sample Files using Universal Radio Hacker. Readable: https://github.karllohner.com/SDR/Decoding/Example_2019-01-18/. Read: 6.12.2026.
