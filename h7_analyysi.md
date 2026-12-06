@@ -42,10 +42,31 @@ More in: [h3_aaltoja_harjaamassa (b, c, d)](https://github.com/nicodefaa/Verkkoo
 
 Install: `sudo apt-get install pipx` > `pipx install urh`
 
-Fix if graph not showing: `pipx runpip urh install "PyQt6<6.12"`
+Fix if visual graph not showing: `pipx runpip urh install "PyQt6<6.12"`
 
 To run: `urh`
 
+Crop to selection:
+
+<img width="419" height="377" alt="kuva" src="https://github.com/user-attachments/assets/e2b5fb44-c57f-4c76-83bb-3b26518a79c7" />
+
+Raw bits selected with the corresponding wave:
+
+<img width="500" height="328" alt="kuva" src="https://github.com/user-attachments/assets/df18b050-6cb8-412f-ae20-4cf5e34b2755" />
+
+### APDU commands
+
+Mandatory 4-byte header and optional body.
+
+Host sends command APDU, card (reading device) answers with response APDU.
+
+Header: CLA Class (1 byte) > INS Instructions (1 byte) > Parameter1 (1 byte) > Parameter2 (1 byte)
+
+Body: Lc Length (e.g. 07 for 7 following bytes) > Data (the following X bytes) > Le (expected length of the response)
+
+<img width="1293" height="161" alt="kuva" src="https://github.com/user-attachments/assets/45266c16-75e8-4e14-86d8-779bf46f48d9" />
+
+More: [h4_NFC_RFID (b)](https://github.com/nicodefaa/VerkkoonTunkeutuminen/blob/main/h4_NFC_RFID.md)
 
 <br>
 
