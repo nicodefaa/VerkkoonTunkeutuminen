@@ -14,7 +14,9 @@ Task: Create a summary / cheatsheet of the whole course's topic. Include informa
 
 ### Some important things to memorize
 
-**Wavelength** is calculated by Online calculator: [(Commsbrief)](https://commsbrief.com/wavelength-calculator-calculating-wavelength-of-radio-waves/)
+**Wavelength** is calculated by *Velocity (speed of light) / frequency = wavelength in meters*. Online calculator: [Commsbrief](https://commsbrief.com/wavelength-calculator-calculating-wavelength-of-radio-waves/)
+
+**Speed of light** is 299 792 458 m/s
 
 <br>
 
