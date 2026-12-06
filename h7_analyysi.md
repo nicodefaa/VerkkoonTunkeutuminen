@@ -123,14 +123,25 @@ Resulting in another signal view of *g001_433.96M_250k filtered with f_low=0.037
 
 <img width="1328" height="291" alt="kuva" src="https://github.com/user-attachments/assets/0a939587-3bcb-4351-8a41-0423ea37f76c" />
 
-I also used rtl-433 to try and analyze the pulse `rtl_433 -r g001_433.96M_250k.cf32 -A`:
+By selecting a section and right clicking *crop to selection* I could "zoom" further in for more precise inspection:
+
+<img width="623" height="315" alt="kuva" src="https://github.com/user-attachments/assets/c89137e8-06bb-426e-8ad8-c75ffed1bdb6" />
+
+The analysis tab also displayed the demodulated digital data of the signal in Bits, Hex or ASCII:
+
+<img width="1427" height="637" alt="kuva" src="https://github.com/user-attachments/assets/0ce23821-b662-4de1-8a5c-3462d8e483a3" />
+
+I also used rtl-433 to try to read and analyze the pulse from the file `rtl_433 -r g001_433.96M_250k.cf32 -A`:
 
 <img width="758" height="367" alt="kuva" src="https://github.com/user-attachments/assets/1e9aa3de-3543-48f8-8dfd-ce9ada3d182e" />
 
-
-
-
 (Reference: Lohner n.d.)
+
+<br>
+
+Although it would have been fun to dive in further for the analysis, I was running out of time for the assignment return, so I had to stop for now.
+
+It was still an interesting revision of using URH and I'm sure this added practice will be useful in the future learning.
 
 <br>
 
